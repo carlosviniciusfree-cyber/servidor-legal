@@ -1,0 +1,2 @@
+# servidor-legal
+ENTRA PESSOAL SEU PING AGRADEÇE
